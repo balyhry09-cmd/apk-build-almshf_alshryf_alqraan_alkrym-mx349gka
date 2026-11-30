@@ -1,0 +1,6 @@
+{
+  "name": "المصحف الشريف",
+  "description": "تطبيق القرآن الكريم بالرسم العثماني مع التفسير وأحكام التجويد الملونة وتقليب الصفحات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
